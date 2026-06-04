@@ -4,41 +4,49 @@
 <title>AcadXL · Locked Sims</title>
 <style>
   :root{--orange:#F26522;--blue:#4DB8E8;--bg:#0E1116;--card:#141823;--line:#222836;--mut:#8a93a3}
-  *{box-sizing:border-box}
-  html,body{margin:0;min-height:100%}
-  body{background:var(--bg);color:#e7ecf3;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-       padding:max(24px,env(safe-area-inset-top)) 20px 40px}
-  .wrap{max-width:680px;margin:0 auto}
-  header{text-align:center;margin:18px 0 30px}
-  .mark{font-weight:800;font-size:30px;letter-spacing:.5px}
-  .mark b{color:var(--orange)}
+  *{box-sizing:border-box}html,body{margin:0;min-height:100%}
+  body{background:var(--bg);color:#e7ecf3;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;padding:max(24px,env(safe-area-inset-top)) 20px 48px}
+  .wrap{max-width:760px;margin:0 auto}
+  header{text-align:center;margin:18px 0 26px}
+  .mark{font-weight:800;font-size:30px;letter-spacing:.5px}.mark b{color:var(--orange)}
   .tag{color:var(--mut);font-size:11px;letter-spacing:3px;text-transform:uppercase;margin-top:6px}
-  .grid{display:grid;gap:14px}
-  a.card{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;
-         background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px;
-         transition:border-color .15s,transform .1s}
-  a.card:hover{border-color:var(--blue)}
-  a.card:active{transform:scale(.99)}
-  .ic{font-size:26px;width:42px;text-align:center;flex:0 0 auto}
-  .ti{font-weight:600;font-size:17px}
-  .ds{color:var(--mut);font-size:12.5px;margin-top:3px}
+  h2{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin:26px 4px 12px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
+  a.card{display:flex;align-items:center;gap:13px;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:13px;padding:15px 16px;transition:border-color .15s,transform .1s}
+  a.card:hover{border-color:var(--blue)}a.card:active{transform:scale(.99)}
+  .ic{font-size:24px;width:38px;text-align:center;flex:0 0 auto}
+  .ti{font-weight:600;font-size:15.5px}.ds{color:var(--mut);font-size:11.5px;margin-top:2px}
   .lock{margin-left:auto;color:var(--mut);font-size:13px}
-  footer{color:#5b6472;font-size:11px;text-align:center;margin-top:30px;line-height:1.6}
-</style></head>
-<body><div class="wrap">
-  <header>
-    <div class="mark">Acad<b>XL</b></div>
-    <div class="tag">Education with discipline</div>
-  </header>
-  <div class="grid">
-    <a class="card" href="structure-of-atom.html">
-      <span class="ic">⚛️</span>
-      <span>
-        <div class="ti">Structure of Atom</div>
-        <div class="ds">Bohr model · photoelectric · spectra · 3D orbitals</div>
-      </span>
-      <span class="lock">🔒</span>
-    </a>
-  </div>
-  <footer>Each sim is password-protected. Works offline once opened.</footer>
+  footer{color:#5b6472;font-size:11px;text-align:center;margin-top:34px;line-height:1.7}
+</style></head><body><div class="wrap">
+  <header><div class="mark">Acad<b>XL</b></div><div class="tag">Education with discipline</div></header>
+    <h2>Chemistry</h2>
+    <div class="grid">
+      <a class="card" href="structure-of-atom.html"><span class="ic">⚛️</span><span><div class="ti">Structure of Atom</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="coordination-compounds.html"><span class="ic">🧪</span><span><div class="ti">Coordination Compounds</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="d-f-block-explorer.html"><span class="ic">🧲</span><span><div class="ti">d- & f-Block Elements</div><div class="ds">needs internet (katex)</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="periodic-table-simulator.html"><span class="ic">🔢</span><span><div class="ti">Interactive Periodic Table</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="periodicity-explorer.html"><span class="ic">📈</span><span><div class="ti">Periodicity Explorer</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+    </div>
+    <h2>Physics</h2>
+    <div class="grid">
+      <a class="card" href="acadxl-electric-field-simulator.html"><span class="ic">⚡</span><span><div class="ti">Electric Field Lines</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="electric-field-simulator.html"><span class="ic">⚡</span><span><div class="ti">Electric Field Lines (alt)</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="fields-student.html"><span class="ic">🔌</span><span><div class="ti">Electric Fields & Equipotentials</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="flux-visualizer.html"><span class="ic">🌐</span><span><div class="ti">Gauss Flux Visualizer</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="gauss-symmetries.html"><span class="ic">🧮</span><span><div class="ti">Gauss's Law & Symmetry</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="meter-bridge.html"><span class="ic">🌉</span><span><div class="ti">Meter Bridge</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="ohms-law-verification.html"><span class="ic">🔋</span><span><div class="ti">Ohm's Law Verification</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="post-office-box.html"><span class="ic">📮</span><span><div class="ti">Post Office Box</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="potentiometer-lab.html"><span class="ic">🎚️</span><span><div class="ti">Potentiometer · 3 Experiments</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="hoop-normal-force.html"><span class="ic">⭕</span><span><div class="ti">Rolling Hoop · Normal Force</div><div class="ds">needs internet (katex)</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="position-vector-3d.html"><span class="ic">🧭</span><span><div class="ti">Position Vector & Direction Cosines</div><div class="ds">needs internet (three.js)</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="ray-optics-mindmap.html"><span class="ic">🔭</span><span><div class="ti">Ray Optics Mind Map</div><div class="ds">needs internet (fonts)</div></span><span class="lock">🔒</span></a>
+      <a class="card" href="semiconductor-lab.html"><span class="ic">💡</span><span><div class="ti">Semiconductor Electronics Lab</div><div class="ds">offline-ready</div></span><span class="lock">🔒</span></a>
+    </div>
+    <h2>Exam prep</h2>
+    <div class="grid">
+      <a class="card" href="jee-advanced-simulator.html"><span class="ic">📝</span><span><div class="ti">JEE Advanced Exam Simulator</div><div class="ds">needs internet (katex+jszip)</div></span><span class="lock">🔒</span></a>
+    </div>
+  <footer>19 sims · each password-protected · works offline once opened<br>Add to Home Screen for one-tap access</footer>
 </div></body></html>
