@@ -26,7 +26,7 @@
   </form>
 <script>
 const ENC="meter-bridge.enc",ITER=200000,$=id=>document.getElementById(id);
-const INJ="<script>document.addEventListener('click',function(ev){var t=ev.target&&ev.target.closest&&ev.target.closest('#axl-home,#axl-home-link');if(t){ev.preventDefault();ev.stopPropagation();try{ev.stopImmediatePropagation();}catch(_){}(window.parent||window).postMessage('axl-home','*');}},true);<\/script>";
+const INJ="<script>document.addEventListener('click',function(ev){var t=ev.target&&ev.target.closest&&ev.target.closest('#axl-home,#axl-home-link,#acadxl-home-btn,a[href=\"/\"]');if(t){ev.preventDefault();ev.stopPropagation();try{ev.stopImmediatePropagation();}catch(_){}(window.parent||window).postMessage('axl-home','*');}},true);<\/script>";
 // prefetch the encrypted payload while the user types the password
 const encP=fetch(ENC).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()});
 // child sim asks (via postMessage) to go home -> back to the hub
